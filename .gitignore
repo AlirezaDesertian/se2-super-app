@@ -14,3 +14,4 @@ htmlcov/
 .coverage
 staticfiles/
 media/
+docs/scripts/
